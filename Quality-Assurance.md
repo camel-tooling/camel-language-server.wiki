@@ -5,3 +5,5 @@ Keep the project in the good shape, working and user friendly
 * Tomas Sedmik (https://github.com/tsedmik)
 * Dominik Jelinek (https://github.com/djelinek)
 
+# Related articles
+[How to try Camel Language server in Eclipse Standalone](https://github.com/camel-tooling/camel-language-server/wiki/QA:-How-to-try-Camel-Language-server-in-Eclipse-Standalone)
