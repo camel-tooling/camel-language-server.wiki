@@ -1,4 +1,4 @@
-If you want to try **the latest server** (built from master branch) or **your contribution** (built from your fork/branch) in Eclipse standalone, please proceed with the following step-by-step guide.
+If you want to try **the latest server** (built from main branch) or **your contribution** (built from your fork/branch) in Eclipse standalone, please proceed with the following step-by-step guide.
 
 ## How to install local build of Apache Camel LSP into Eclipse IDE
 1. Install Eclipse IDE for Enterprise Java Developers from https://www.eclipse.org/downloads/packages/
